@@ -46,3 +46,5 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);f
 footer a{margin-right:16px}
 .small{font-size:13px}
 @media(max-width:760px){.grid,.steps{grid-template-columns:1fr}.nav{align-items:flex-start;flex-direction:column;padding:16px 0}.hero{padding-top:34px}main{padding-top:38px}}
+
+/* Fresh Pages build trigger for VYRA's TikTok ownership file. */
