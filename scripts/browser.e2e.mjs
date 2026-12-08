@@ -185,7 +185,7 @@ try {
   assert.equal(await page.locator("#evidence a[href*='examples/sql']").count(),1);
   assert.equal(await page.locator("#evidence a[href*='examples/csv']").count(),1);
   assert.ok((await page.locator(".hero-terminal").innerText()).includes("mismatch"));
-  assert.equal(await page.locator(".project-grid .project-card").count(),3);
+  assert.equal(await page.locator(".project-grid .project-card").count(),4);
   await page.locator(".project-show-more").click();
   assert.equal(await page.locator(".project-grid .project-card").count(),5);
 

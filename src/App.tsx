@@ -137,7 +137,7 @@ export default function App() {
     .filter((project) => filter === "all" || project.group === filter)
     .sort((a,b) => publicFirstOrder[a.id] - publicFirstOrder[b.id]);
   const visibleProjects = filter === "all" && !showAllProjects
-    ? matchingProjects.slice(0, 3)
+    ? matchingProjects.slice(0, 4)
     : matchingProjects;
   const displayTechnology = (technology: string) =>
     locale === "es" ? ({
