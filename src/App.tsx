@@ -162,7 +162,7 @@ export default function App() {
           <nav id="site-nav" className={menuOpen ? "site-nav open" : "site-nav"} aria-label={t.navLabel}>
             {sectionIds.map((id, i) => (
               <a key={id} ref={i === 0 ? firstNavRef : undefined} href={"#" + id} aria-current={activeSection === id ? "location" : undefined} onClick={() => {setActiveSection(id);setMenuOpen(false);}}>
-                <span>{String(i + 1).padStart(2, "0")}.</span> {t.nav[i]}
+                {t.nav[i]}
               </a>
             ))}
           </nav>
@@ -396,15 +396,6 @@ export default function App() {
                   </a>
                   <a className="contact-secondary" href={localPage("hiring/")}>{t.hiringBrief}<ArrowUpRight size={15} aria-hidden="true"/></a>
                   <a className="contact-secondary" href={UPWORK} target="_blank" rel="noopener noreferrer">{locale === "es" ? "Contratar servicios freelance en Upwork" : "Hire freelance development on Upwork"}<ArrowUpRight size={15} aria-hidden="true"/></a>
-                </article>
-                <article className="contact-path contact-path-business">
-                  <span className="contact-path-label">{t.contactBusinessLabel}</span>
-                  <h3>{t.contactBusinessTitle}</h3>
-                  <p>{t.contactBusinessDesc}</p>
-                  <a className="button button-dark" href={"mailto:" + EMAIL + "?subject=" + encodeURIComponent(locale === "es" ? "Consulta sobre software empresarial VYRA" : "VYRA business software inquiry")}>
-                    <Mail size={18} aria-hidden="true"/>{t.contactBusinessAction}<ArrowUpRight size={16} aria-hidden="true"/>
-                  </a>
-                  <a className="contact-secondary" href={localPage("trust/")}>{t.contactBuyerAction}<ShieldCheck size={15} aria-hidden="true"/></a>
                 </article>
               </div>
               <div className="contact-utilities">

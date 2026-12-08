@@ -50,13 +50,13 @@ The portfolio repository's About description still contains an old alias. Updati
 
 Suggested description:
 
-\`Alerson Morales | Full-stack software developer · backend · AI automation · engineering portfolio\`
+\`Junior developer portfolio: runnable Python/SQL/JS examples with tests. React + TypeScript, bilingual EN/ES.\`
 
 Suggested Website:
 
 \`https://natanaelprogimo-afk.github.io/portfolio/\`
 
-Suggested topics: \`portfolio\`, \`react\`, \`typescript\`, \`software-engineering\`, \`full-stack\`, \`automation\`.
+Suggested topics: \`portfolio\`, \`junior-developer\`, \`python\`, \`react\`, \`typescript\`, \`sql\`, \`remote-work\`, \`uruguay\`.
 
 A prepared profile README is at \`docs/GITHUB_PROFILE_README.md\`; it will not appear on the GitHub account profile until copied into a public repository named exactly \`natanaelprogimo-afk/natanaelprogimo-afk\`.
 
