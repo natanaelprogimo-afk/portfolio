@@ -33,13 +33,6 @@ export default function VisitorRoutes({ locale }: { locale: Locale }) {
             </a>
           </article>
         </div>
-        <p className="route-buyer">
-          {t.routeBuyerPrompt}
-          <a className="route-buyer-link" href={import.meta.env.BASE_URL + locale + "/trust/"}>
-            {t.routeBuyerAction}<ArrowUpRight size={15} aria-hidden="true"/>
-          </a>
-        </p>
-        <p className="routes-disclaimer">{t.routeDisclaimer}</p>
       </div>
     </section>
   );

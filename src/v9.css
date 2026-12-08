@@ -491,3 +491,6 @@ body{background:var(--bg)}
 
 /* V18b: a single hiring path in the contact section; the buyer card was removed. */
 .contact-paths{grid-template-columns:1fr;max-width:640px}
+
+/* V19: toolkit tags with public evidence are bold with an accent border (weight is the non-color cue). */
+.tag-list span.has-evidence{border-color:var(--accent);color:#e6f8cc;font-weight:750}
