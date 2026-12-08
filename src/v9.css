@@ -488,3 +488,6 @@ body{background:var(--bg)}
   .hero h1{font-size:clamp(40px,4vw,58px);line-height:1.08;letter-spacing:-.055em;max-width:none}
   .hero .hero-name{font-size:18px}
 }
+
+/* V18b: a single hiring path in the contact section; the buyer card was removed. */
+.contact-paths{grid-template-columns:1fr;max-width:640px}

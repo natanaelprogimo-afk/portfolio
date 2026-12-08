@@ -158,16 +158,14 @@ try {
   // V9: distinct, functional buyer and recruiter contact entry points.
   for(const lang of ["en","es"]){
     await page.goto(origin+"/"+lang+"/#contact",{waitUntil:"networkidle"});
-    assert.equal(await page.locator(".contact-paths .contact-path").count(),2);
+    assert.equal(await page.locator(".contact-paths .contact-path").count(),1);
     const links=await page.locator(".contact-paths a[href^='mailto:']").evaluateAll(items=>items.map(a=>a.getAttribute("href")));
-    assert.equal(links.length,2);
+    assert.equal(links.length,1);
     assert.ok(links.some(uri=>uri.includes(lang === "es" ? "Oportunidad%20laboral%20remota" : "Remote%20software%20engineering")));
-    assert.ok(links.some(uri=>uri.includes(lang === "es" ? "Consulta%20sobre%20software" : "VYRA%20business")));
     assert.equal(await page.locator('.hero-meta a[href*="upwork.com/freelancers/"]').count(),1);
-    assert.equal(await page.locator('.contact-path-business a[href*="upwork.com/freelancers/"]').count(),0);
-    assert.equal(await page.locator('.contact-path:not(.contact-path-business) a[href*="upwork.com/freelancers/"]').count(),1);
+    assert.equal(await page.locator('.contact-path a[href*="upwork.com/freelancers/"]').count(),1);
     assert.equal(await page.locator(".contact-path a[href$='/"+lang+"/hiring/']").count(),1);
-    assert.equal(await page.locator(".contact-path a[href$='/"+lang+"/trust/']").count(),1);
+    assert.equal(await page.locator(".site-footer a[href$='/"+lang+"/trust/']").count(),1);
     assert.equal(await page.locator(".hero-visual .visual-disclaimer").count(),1);
   }
   await page.goto(origin+"/en/",{waitUntil:"networkidle"});
@@ -358,7 +356,7 @@ try {
     const box=node.getBoundingClientRect();
     return {left:box.left,right:box.right,viewport:document.documentElement.clientWidth};
   }));
-  assert.equal(contactWidths.length,2);
+  assert.equal(contactWidths.length,1);
   assert.ok(contactWidths.every(x=>x.left>=-1&&x.right<=x.viewport+1),
     "Contact entry cards must fit narrow screens: "+JSON.stringify(contactWidths));
   const social=await page.evaluate(()=>{

@@ -22,7 +22,7 @@ const alternates = slug =>
 const pageCopy = {
   en:{
     title:"Alerson Morales | Junior Software Developer in Uruguay",
-    description:"Alerson Morales develops Python automations, REST API integrations, React apps and SQL data workflows. Explore reproducible public examples; available for remote roles.",
+    description:"Junior developer in Uruguay building Python services, React interfaces and SQL data tools, with public code, tests and runnable examples. Open to remote junior roles.",
     subtitle:"Python · React/TypeScript · API REST · Testing",
     headline:"Junior developer. Code you can review.",
     intro:"Inspect runnable browser demos, a Python CSV comparison tool and a tested local Python API. Independent examples use fictional data; private systems are not presented as released products.",
@@ -31,7 +31,7 @@ const pageCopy = {
   },
   es:{
     title:"Alerson Morales | Desarrollador Junior en Uruguay",
-    description:"Alerson Morales desarrolla automatizaciones Python, integraciones API REST, aplicaciones React y flujos SQL. Ejemplos reproducibles y disponibilidad remota.",
+    description:"Desarrollador junior en Uruguay: servicios Python, interfaces React y datos SQL, con código público, pruebas y ejemplos ejecutables. Busco puestos junior remotos.",
     subtitle:"Python · React/TypeScript · API REST · Testing",
     headline:"Desarrollador junior. Código para revisar.",
     intro:"Examina demostraciones interactivas, una herramienta Python de comparación CSV y una API Python local con pruebas. Los ejemplos usan datos ficticios y los sistemas privados no se presentan como publicados.",

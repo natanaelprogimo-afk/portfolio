@@ -50,7 +50,7 @@ The portfolio repository's About description still contains an old alias. Updati
 
 Suggested description:
 
-\`Alerson Morales | Full-stack software developer · backend · AI automation · engineering portfolio\`
+\`Junior developer portfolio: runnable Python/SQL/JS examples with tests. React + TypeScript, bilingual EN/ES.\`
 
 Suggested Website:
 
