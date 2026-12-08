@@ -82,7 +82,7 @@ function make(lang, qa=false) {
       "Client websites: dental practice and paint retailer (references pending).",
       "VYRA: independent software projects, mostly private/unreleased."]);
     section("Technical skills");
-    lines(["Python, JavaScript, TypeScript, React, HTML/CSS, Node.js and SQL",
+    lines(["Python, JavaScript, TypeScript, Java, PHP, C#, React, HTML/CSS, Node.js and SQL",
       "REST APIs, SQLite, CSV validation, Git/GitHub, automated testing",
       "React Native/Expo and Supabase in private, unreleased projects"]);
     section("Education and languages");
@@ -106,7 +106,7 @@ function make(lang, qa=false) {
       "Clientes: dos sitios web terminados (referencias pendientes).",
       "VYRA: proyectos independientes principalmente privados."]);
     section("Competencias técnicas");
-    lines(["Python, JavaScript, TypeScript, React, HTML/CSS, Node.js y SQL",
+    lines(["Python, JavaScript, TypeScript, Java, PHP, C#, React, HTML/CSS, Node.js y SQL",
       "API REST, SQLite, validación CSV, Git/GitHub y pruebas automáticas",
       "React Native/Expo y Supabase en proyectos privados sin publicar"]);
     section("Formación e idiomas");
