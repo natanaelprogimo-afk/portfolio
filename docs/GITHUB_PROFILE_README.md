@@ -10,7 +10,7 @@ I'm an early-career software developer based in Uruguay, seeking junior remote e
 
 ### Verified public work
 
-- [Professional portfolio](https://natanaelprogimo-afk.github.io/portfolio/en/) — bilingual full-stack site and case studies
+- [Professional portfolio](https://natanaelprogimo-afk.github.io/portfolio/en/) — bilingual React + TypeScript site and case studies
 - [Recruiter brief](https://natanaelprogimo-afk.github.io/portfolio/en/hiring/) — quick overview with links to inspect
 - [Interactive engineering lab](https://natanaelprogimo-afk.github.io/portfolio/en/labs/) — synthetic CSV, idempotency and event examples
 - [Python API source and tests](https://github.com/natanaelprogimo-afk/portfolio/tree/main/examples/backend) — local HTTP, input validation, SQLite and request replay
