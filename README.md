@@ -62,4 +62,4 @@ GitHub Actions also runs browser end-to-end tests and automated axe-core accessi
 
 Public demonstrations use synthetic data and are independent from private VYRA code. Projects are labeled public, private or client work. No clients, results, certifications or sales are invented.
 
-© 2026 Alerson Morales.
+Code is released under the [MIT License](LICENSE). © 2026 Alerson Morales.
