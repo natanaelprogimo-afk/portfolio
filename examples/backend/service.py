@@ -62,11 +62,18 @@ class OrderService:
         with self.lock:
             return self.db.execute("SELECT COUNT(*) FROM orders").fetchone()[0]
 
+    def close(self):
+        with self.lock:
+            self.db.close()
 
-SERVICE = OrderService()
+
+MAX_BODY_BYTES = 16384
 
 
 class Handler(BaseHTTPRequestHandler):
+    """HTTP layer. The order service lives on the server (`self.server.service`),
+    so each server, and each test, owns its own database."""
+
     def respond(self, status, value):
         body = json.dumps(value).encode()
         self.send_response(status)
@@ -87,13 +94,22 @@ class Handler(BaseHTTPRequestHandler):
             return self.respond(404, {"error": "Not found."})
         try:
             size = int(self.headers.get("Content-Length", "0"))
-            if not 1 <= size <= 16384:
-                return self.respond(413, {"error": "Body length must be 1-16384 bytes."})
+            if size > MAX_BODY_BYTES:
+                return self.respond(413, {"error": "Body must be at most " + str(MAX_BODY_BYTES) + " bytes."})
+            if size < 1:
+                return self.respond(400, {"error": "Request body is required."})
             body = json.loads(self.rfile.read(size))
         except (ValueError, UnicodeDecodeError):
             return self.respond(400, {"error": "Invalid request JSON."})
-        status, response = SERVICE.submit(self.headers.get("Idempotency-Key", ""), body)
+        status, response = self.server.service.submit(self.headers.get("Idempotency-Key", ""), body)
         self.respond(status, response)
+
+
+def make_server(port, service=None, handler_class=Handler):
+    """Bind an HTTP server to loopback only. Port 0 lets the OS pick a free port."""
+    server = ThreadingHTTPServer(("127.0.0.1", port), handler_class)
+    server.service = OrderService() if service is None else service
+    return server
 
 
 if __name__ == "__main__":
@@ -101,4 +117,4 @@ if __name__ == "__main__":
     if not 1 <= port <= 65535:
         raise SystemExit("DEMO_PORT must be a valid port.")
     print("Educational local API at http://127.0.0.1:" + str(port))
-    ThreadingHTTPServer(("127.0.0.1", port), Handler).serve_forever()
+    make_server(port).serve_forever()
