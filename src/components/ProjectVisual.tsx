@@ -10,7 +10,7 @@ export default function ProjectVisual({ id, locale }: { id: string; locale: Loca
     return (
       <div className="project-proof project-proof--portfolio" role="img" aria-label={es ? "Extracto textual del portafolio público; no es una captura de pantalla" : "Textual excerpt from the public portfolio; not a screenshot"}>
         <div className="project-proof-head"><span className="proof-light" /> <span>{es ? "SITIO PÚBLICO · CÓDIGO DISPONIBLE" : "PUBLIC SITE · SOURCE AVAILABLE"}</span><Code2 size={17} aria-hidden="true" /></div>
-        <div className="proof-browser-title">AM<span>.</span> <small>{es ? "Desarrollador full-stack" : "Full-stack developer"}</small></div>
+        <div className="proof-browser-title">AM<span>.</span> <small>{es ? "Desarrollador junior" : "Junior developer"}</small></div>
         <strong>{es ? "Problemas complejos." : "Complex problems."}<em>{es ? " Software claro." : " Clear software."}</em></strong>
         <span className="proof-footnote">{es ? "Contenido real de esta web · React y TypeScript" : "Actual text from this website · React & TypeScript"}</span>
       </div>
