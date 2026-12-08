@@ -20,6 +20,8 @@ const EMAIL = "moralesalerson@gmail.com";
 const sectionIds = ["evidence", "about", "work", "contact"] as const;
 const groupIds: Array<"all" | ProjectGroup> = ["all", "systems", "product", "client"];
 const iconList = [Code2, Database, Workflow, Layers3] as const;
+// Tools that have public code and tests in this repository; shown in bold on the toolkit list.
+const evidenceTools = new Set(["React", "TypeScript", "JavaScript", "HTML / CSS", "Python", "Node.js", "SQL", "REST APIs", "Git", "Testing"]);
 const CSV_COMMAND = "python examples/csv/reconcile.py --feed examples/csv/fixtures/feed.csv --observed examples/csv/fixtures/observed.csv --output report.csv";
 
 export default function App() {
@@ -256,10 +258,10 @@ export default function App() {
 
         <div className="proof-strip">
           <div className="container proof-grid">
-            <div><strong>02</strong><span>{t.proof1}</span></div>
-            <div><strong>C1</strong><span>{t.proof2}</span></div>
-            <div><strong>UY</strong><span>{t.proof3}</span></div>
-            <div><strong>2025</strong><span>{t.proof4}</span></div>
+            <div><strong>3</strong><span>{t.proof1}</span></div>
+            <div><strong>34</strong><span>{t.proof2}</span></div>
+            <div><strong>6</strong><span>{t.proof3}</span></div>
+            <div><strong>C1</strong><span>{t.proof4}</span></div>
           </div>
         </div>
 
@@ -373,7 +375,7 @@ export default function App() {
                 return <article className="expertise-row" key={item.title}>
                   <div className="expertise-symbol"><Icon size={23} strokeWidth={1.65} /></div>
                   <div className="expertise-info"><h3>{item.title}</h3><p>{item.desc}</p></div>
-                  <div className="tag-list">{item.tags.map((tag) => <span key={tag}>{tag}</span>)}</div>
+                  <div className="tag-list">{item.tags.map((tag) => <span key={tag} className={evidenceTools.has(tag) ? "has-evidence" : undefined}>{tag}</span>)}</div>
                 </article>;
               })}
             </div>

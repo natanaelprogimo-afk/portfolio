@@ -109,7 +109,7 @@ try {
     assert.equal(await page.locator(".verified-quick-links a").count(),4);
     assert.equal(await page.locator(".project-status-guide").count(),1);
     assert.equal(await page.locator("#start-here .route-card a[href$='/"+language+"/hiring/']").count(),1);
-    assert.equal(await page.locator("#start-here a.route-buyer-link[href$='/"+language+"/trust/']").count(),1);
+    assert.equal(await page.locator("#start-here .route-buyer-link").count(),0);
     assert.equal(await page.locator(".hero-cta a[href$='resume-"+language+".pdf']").count(),1);
     assert.equal(await page.locator(".hero-meta a").count(),3);
     assert.equal(await page.locator(".hero-cta a[href='#evidence']").count(),1);
