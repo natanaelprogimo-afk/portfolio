@@ -1,5 +1,7 @@
 # Alerson Morales — Junior Software Developer (Python & React)
 
+[![Quality checks](https://github.com/natanaelprogimo-afk/portfolio/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/natanaelprogimo-afk/portfolio/actions/workflows/quality.yml)
+
 Early-career developer in Uruguay, looking for **100% remote junior roles** in Python/backend, React frontend, or QA and test automation.
 
 **Languages:** Spanish (native), English (C1), Portuguese (intermediate)

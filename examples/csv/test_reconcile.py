@@ -4,7 +4,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from reconcile import ValidationError, export_csv, load_catalog, reconcile
+from reconcile import MAX_PRICE, ValidationError, export_csv, load_catalog, reconcile
 
 
 class CsvReconciliationTests(unittest.TestCase):
@@ -38,10 +38,16 @@ class CsvReconciliationTests(unittest.TestCase):
             ("sku,price\nA,abc\n", "invalid price"),
             ("sku,price\n,3\n", "mandatory"),
             ("sku,price\nA,2,unexpected\n", "unexpected columns"),
+            ("sku,price\nA,1e2000000\n", "exceeds maximum"),
+            ("sku,price\nA,1000000000.01\n", "exceeds maximum"),
         ]
         for index, (text, message) in enumerate(cases):
             with self.subTest(index=index), self.assertRaisesRegex(ValidationError, message):
                 load_catalog(self.write(f"bad{index}.csv", text))
+
+    def test_price_at_the_limit_is_accepted(self):
+        rows = load_catalog(self.write("limit.csv", "sku,price\nA,1000000000\n"))
+        self.assertEqual(rows["a"]["price"], MAX_PRICE)
 
     def test_rejects_missing_and_duplicate_headers(self):
         for index, data in enumerate(["name,amount\nA,1\n", "sku,price,sku\nA,2,B\n"]):

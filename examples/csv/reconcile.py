@@ -10,14 +10,25 @@ import argparse
 import csv
 from decimal import Decimal, InvalidOperation
 from pathlib import Path
+from typing import TypedDict
+
+# Upper bound keeps a hostile value such as 1e2000000 from expanding into a
+# multi-megabyte string when prices are written back out as plain decimals.
+MAX_PRICE = Decimal("1000000000")
 
 
 class ValidationError(ValueError):
     """The input is missing required columns or contains invalid records."""
 
 
-def load_catalog(path: Path) -> dict[str, dict[str, str | Decimal]]:
-    catalog: dict[str, dict[str, str | Decimal]] = {}
+class CatalogRow(TypedDict):
+    sku: str
+    price: Decimal
+    title: str
+
+
+def load_catalog(path: Path) -> dict[str, CatalogRow]:
+    catalog: dict[str, CatalogRow] = {}
     try:
         with path.open("r", newline="", encoding="utf-8-sig") as stream:
             reader = csv.DictReader(stream, restkey="_extra_fields", restval=None, strict=True)
@@ -41,6 +52,8 @@ def load_catalog(path: Path) -> dict[str, dict[str, str | Decimal]]:
                     raise ValidationError(f"{path.name}:{line}: invalid price") from exc
                 if not price.is_finite() or price < 0:
                     raise ValidationError(f"{path.name}:{line}: price must be nonnegative and finite")
+                if price > MAX_PRICE:
+                    raise ValidationError(f"{path.name}:{line}: price exceeds maximum of {MAX_PRICE}")
                 catalog[key] = {
                     "sku": sku,
                     "price": price,
@@ -52,8 +65,8 @@ def load_catalog(path: Path) -> dict[str, dict[str, str | Decimal]]:
 
 
 def reconcile(
-    feed: dict[str, dict[str, str | Decimal]],
-    observed: dict[str, dict[str, str | Decimal]],
+    feed: dict[str, CatalogRow],
+    observed: dict[str, CatalogRow],
 ) -> list[dict[str, str]]:
     result: list[dict[str, str]] = []
     for key in sorted(set(feed) | set(observed)):
@@ -65,12 +78,12 @@ def reconcile(
         else:
             status = "match" if left["price"] == right["price"] else "mismatch"
         result.append({
-            "SKU": str((left or right)["sku"]),
+            "SKU": (left or right)["sku"],
             "Status": status,
             "Feed Price": format(left["price"], "f") if left else "",
             "Observed Price": format(right["price"], "f") if right else "",
-            "Feed Title": str(left["title"]) if left else "",
-            "Observed Title": str(right["title"]) if right else "",
+            "Feed Title": left["title"] if left else "",
+            "Observed Title": right["title"] if right else "",
         })
     return result
 

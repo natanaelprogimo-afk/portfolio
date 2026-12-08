@@ -28,7 +28,7 @@ curl -i -X POST http://127.0.0.1:8765/v1/orders \
   -d '{"sku":"SKU-001","quantity":3,"unit_price_cents":2999}'
 ```
 
-The first valid POST returns **HTTP 201**, including `id`, `sku`, `amount_cents: 8997` and `replayed: false`. Repeat **the same request and key** to receive **HTTP 200** and `replayed: true`, without creating a second order. Reusing the key with a **different** request yields **HTTP 409**. Invalid keys or payloads yield **HTTP 400**.
+The first valid POST returns **HTTP 201**, including `id`, `sku`, `amount_cents: 8997` and `replayed: false`. Repeat **the same request and key** to receive **HTTP 200** and `replayed: true`, without creating a second order. Reusing the key with a **different** request yields **HTTP 409**. Invalid keys, invalid payloads, malformed JSON and empty bodies yield **HTTP 400**; a declared body over 16 KB yields **HTTP 413**.
 
 ## Reproduce the tests
 
@@ -38,7 +38,7 @@ From the repository root:
 python -m unittest discover -s examples/backend -p "test_*.py" -v
 ```
 
-The unit tests cover validation, idempotency replay/conflict, single-order semantics, and concurrent calls against the local in-memory service. A passing test is not a production-security audit.
+The tests cover validation, idempotency replay/conflict, single-order semantics and concurrent calls, plus the HTTP layer itself (status codes, headers, oversized and empty bodies) against a real server on a free loopback port. A passing test is not a production-security audit.
 
 ## Technical boundaries
 
