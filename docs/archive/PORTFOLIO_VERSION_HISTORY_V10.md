@@ -15,7 +15,7 @@ Recruiter-oriented portfolio written with React, TypeScript and Vite. Public cod
 - Work cards order inspectable public work before client-reported and private prototypes. Card numbering and generic Spanish technologies are presentation-localized.
 - Responsive contact shortcut, reduced mobile card density and bilingual section numbering improve discoverability.
 - CI exercises hash navigation, mobile keyboard focus, Spanish project labels and recruiter-header layout.
-- [Upwork portfolio editorial package](docs/UPWORK_EVIDENCE_PACK_V10.md) contains accurately scoped draft cases; it is **not** uploaded to Upwork and carries no invented customer or revenue evidence.
+- [Upwork portfolio editorial package](UPWORK_EVIDENCE_PACK_V10.md) contains accurately scoped draft cases; it is **not** uploaded to Upwork and carries no invented customer or revenue evidence.
 
 ## V9: premium evidence-led UX refresh and buyer vs recruiter contact
 
@@ -24,7 +24,7 @@ Recruiter-oriented portfolio written with React, TypeScript and Vite. Public cod
 - Conceptual architecture illustration visibly identifies itself as *not a product screenshot*; no fake dashboards, certifications or usage statistics.
 - Accessible current-section navigation using `aria-current="location"`; refined 44px touch goals, focus, reduced motion and forced-color support.
 - Browser QA verifies contact flows, correct localized links, active navigation and 320px card boundaries. This does **not** claim perfect WCAG compliance or measured real-user Core Web Vitals.
-- [LinkedIn profile audit and publication kit](docs/LINKEDIN_PROFILE_V9_ACTUAL_AUDIT.md) reflects the actual logged-in **read-only** browser tab, without editing the user's account.
+- [LinkedIn profile audit and publication kit](LINKEDIN_PROFILE_V9_ACTUAL_AUDIT.md) reflects the actual logged-in **read-only** browser tab, without editing the user's account.
 
 ## V8: release integrity and touch-accessibility improvements
 
@@ -40,14 +40,14 @@ Recruiter-oriented portfolio written with React, TypeScript and Vite. Public cod
 - Main hero actions emphasize executable public evidence and commercial due diligence rather than overwhelming users with five competing equal-priority links.
 - Responsive audience cards and minimum-sized tap targets improve navigation and keyboard use; pre-existing Chrome/axe regressions are extended.
 - Professional `schema.org/Person` JSON-LD identifies the actual developer, publicly verifiable social links and Uruguay only; it does not claim certifications or a registered separate company.
-- [UX audit and next-phase evidence roadmap](docs/PORTFOLIO_UX_AUDIT_V7.md).
+- [UX audit and next-phase evidence roadmap](PORTFOLIO_UX_AUDIT_V7.md).
 
 ## Seven SaaS/agent products — private commercial intake preparation
 
-- [Seven anonymous product intake dossiers](commercial/README.md): P01–P07 with placeholders only; **no product names, features, claims or prices are inferred**.
-- [15 launch gates per product](commercial/seven-products.template.json): all 105 start `NOT_VERIFIED` and no product is approved for sale.
-- [Readiness validator](commercial/validate.mjs) with deliberate fail-closed rules and public-repo anonymity guard.
-- [Security and procurement templates](commercial/templates/) for agent permissions, data flows, sales/acceptance, customer questionnaires, support/incident/exit and release evidence.
+- [Seven anonymous product intake dossiers](../../commercial/README.md): P01–P07 with placeholders only; **no product names, features, claims or prices are inferred**.
+- [15 launch gates per product](../../commercial/seven-products.template.json): all 105 start `NOT_VERIFIED` and no product is approved for sale.
+- [Readiness validator](../../commercial/validate.mjs) with deliberate fail-closed rules and public-repo anonymity guard.
+- [Security and procurement templates](../../commercial/templates/) for agent permissions, data flows, sales/acceptance, customer questionnaires, support/incident/exit and release evidence.
 - Use `npm run test:commercial` and `npm run commercial:check` to validate structure; this does not certify actual software.
 - **Never add actual private implementation information or customer data to this public repository.** Move factual product dossiers to a verified private workspace when the owner supplies the seven descriptions.
 - No public product pages, pricing, payment integration, or customer onboarding have been authorized or created.
@@ -55,16 +55,16 @@ Recruiter-oriented portfolio written with React, TypeScript and Vite. Public cod
 ## VYRA commercial trust and product readiness
 
 - [Trust center (English)](https://natanaelprogimo-afk.github.io/portfolio/en/trust/) and [Centro de confianza](https://natanaelprogimo-afk.github.io/portfolio/es/trust/)
-- [Buyer due diligence and assurance requirements](docs/VYRA_BUYER_ASSURANCE.md)
-- [Product-by-product commercial and security release gates](docs/VYRA_LAUNCH_GATES.md)
+- [Buyer due diligence and assurance requirements](../VYRA_BUYER_ASSURANCE.md)
+- [Product-by-product commercial and security release gates](../VYRA_LAUNCH_GATES.md)
 - Future SaaS/agents are clearly labelled as private development or planned; no unverified SOC 2, ISO 27001, independent pentest, SLA or commercial availability claims.
 - Commercial trust pages are checked for browser navigation, privacy-safe copy and automated accessibility.
 
 ## Career preparation (2026)
 
-- [LinkedIn professional copy](docs/LINKEDIN_PROFILE_READY.md) — prepared; requires authenticated owner review before publishing
-- [GitHub profile README](docs/GITHUB_PROFILE_README.md) — prepared; copy into a public same-username profile repository
-- [Hiring and résumé checklist](docs/CAREER_PUBLISHING_CHECKLIST.md) — verification and privacy gates
+- [LinkedIn professional copy](../LINKEDIN_PROFILE_READY.md) — prepared; requires authenticated owner review before publishing
+- [GitHub profile README](../GITHUB_PROFILE_README.md) — prepared; copy into a public same-username profile repository
+- [Hiring and résumé checklist](../CAREER_PUBLISHING_CHECKLIST.md) — verification and privacy gates
 - Two public PDF résumés generated on each build; Spanish copy retains accents, with future role-specific DOCX/PDF templates supplied separately to the owner
 
 ## V5: recruiter brief, exportable examples and accessibility audits
@@ -77,8 +77,8 @@ Recruiter-oriented portfolio written with React, TypeScript and Vite. Public cod
 ## What an interviewer can verify
 
 - [Browser-based examples](https://natanaelprogimo-afk.github.io/portfolio/en/labs/) with editable test input: CSV reconciliation, request idempotency and event metrics.
-- [Python API example](examples/backend/service.py) using the standard library, input validation, SQLite, and idempotency, with [automated tests](examples/backend/test_service.py).
-- [SQL examples](examples/sql/) with synthetic schemas, indexed queries, a window function, a query plan and tests.
+- [Python API example](../../examples/backend/service.py) using the standard library, input validation, SQLite, and idempotency, with [automated tests](../../examples/backend/test_service.py).
+- [SQL examples](../../examples/sql/) with synthetic schemas, indexed queries, a window function, a query plan and tests.
 - [Five portfolio case studies](https://natanaelprogimo-afk.github.io/portfolio/en/cases/) with explicit limitations for private work.
 - One-page English/Spanish PDF résumés and a printable HTML résumé. Private identity documents are intentionally omitted.
 

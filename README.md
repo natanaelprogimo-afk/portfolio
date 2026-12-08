@@ -53,7 +53,7 @@ GitHub Actions also runs browser end-to-end tests and automated axe-core accessi
 | `examples/` | Python, SQL and WordPress examples with tests |
 | `public/` | Static pages: labs, case studies, résumé, VYRA trust pages |
 | `scripts/` | Build steps and tests |
-| `docs/` | Evidence notes, release notes and publishing checklists |
+| `docs/` | Evidence notes and publishing checklists. Old release notes are in `docs/archive/` |
 | `commercial/` | Business-readiness templates for the VYRA product line |
 
 ## Evidence policy
