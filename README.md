@@ -1,80 +1,63 @@
-# Alerson Morales — Junior Software Developer | Python & React
+# Alerson Morales — Junior Software Developer (Python & React)
 
-**Python · REST APIs · React/TypeScript · SQL · Testing & automation**
+Early-career developer in Uruguay, looking for **100% remote junior roles** in Python/backend, React frontend, or QA and test automation.
 
-Early-career software developer based in Uruguay, seeking **100% remote junior engineering roles**, including Python/backend, React frontend and QA/testing. Public code and independent projects are labeled by evidence level.
+**Languages:** Spanish (native), English (C1), Portuguese (intermediate)
+**Contact:** [moralesalerson@gmail.com](mailto:moralesalerson@gmail.com) · [LinkedIn](https://www.linkedin.com/in/alerson-anatael-morales-pintos-4a4634325/) · [Upwork](https://www.upwork.com/freelancers/~016487e77ebf028c40)
 
-[**View portfolio (English)**](https://natanaelprogimo-afk.github.io/portfolio/en/) · [**Ver portafolio (Español)**](https://natanaelprogimo-afk.github.io/portfolio/es/) · [**Recruiter brief**](https://natanaelprogimo-afk.github.io/portfolio/en/hiring/) · [**Upwork**](https://www.upwork.com/freelancers/~016487e77ebf028c40)
+[**Portfolio (English)**](https://natanaelprogimo-afk.github.io/portfolio/en/) · [**Portafolio (Español)**](https://natanaelprogimo-afk.github.io/portfolio/es/) · [**Recruiter brief**](https://natanaelprogimo-afk.github.io/portfolio/en/hiring/) · [**Résumé (PDF)**](https://natanaelprogimo-afk.github.io/portfolio/resume-en.pdf)
 
-## Verified engineering case studies — V15
+## Work you can run and check
 
-The bilingual [technical case study library (English)](https://natanaelprogimo-afk.github.io/portfolio/en/cases/) / [casos técnicos (Español)](https://natanaelprogimo-afk.github.io/portfolio/es/cases/) presents four independently inspectable public examples, followed by one reported completed client-work case and three clearly labeled private projects.
+Every example below is public, uses synthetic data, and ships with tests.
 
-- [Python CSV reconciliation](https://natanaelprogimo-afk.github.io/portfolio/en/cases/#python-csv) — source, synthetic fixtures, decimal-money comparisons, explicit statuses, tests and scope limits.
-- [Python HTTP / SQLite](https://natanaelprogimo-afk.github.io/portfolio/en/cases/#python-api) — local HTTP behavior, input validation, idempotency and unit tests; not a hosted API.
-- [Interactive browser engineering laboratory](https://natanaelprogimo-afk.github.io/portfolio/en/cases/#browser-lab) — three independently implemented JavaScript demonstrations, testable code, safe CSV and idempotency boundaries.
-- [React / TypeScript portfolio](https://natanaelprogimo-afk.github.io/portfolio/en/cases/#portfolio) — public front-end, bilingual routes, accessible components and CI browser tests.
-
-All case descriptions are compiled from explicit English/Spanish structured data (`scripts/render-cases.mjs`), rather than replacing phrases in the English case HTML. Shared static-page navigation styles are in `public/shared-pages.css`; project case styling is in `public/cases.css`.
-
-## V15 improvements and reproducible demos
-
-- [Python HTTP / SQLite — run, curl and test instructions](examples/backend/README.md)
-- [SQLite reporting — runnable SQL and unit test instructions](examples/sql/README.md)
-- [Python CSV — runnable CLI and fixture data](examples/csv/README.md)
-- [Accessible HTML résumé (English)](https://natanaelprogimo-afk.github.io/portfolio/en/resume/) · [Currículum HTML (Español)](https://natanaelprogimo-afk.github.io/portfolio/es/resume/)
-- [Skills-to-evidence matrix for technical evaluation](docs/SKILLS_EVIDENCE_MATRIX.md)
-- [V15 release notes and remaining human-dependent checks](docs/V15_RELEASE_NOTES.md)
-
-The homepage now uses the exact Python CSV command, including a mobile copy control. The mobile lab presents accessible result cards instead of a clipped table; its EN/ES pages are generated from structured content, with translated runtime errors. Bilingual cases explicitly distinguish four public source examples, one client-work case without public references and three unreleased/private projects. The sitemap contains only canonical EN/ES pages; legacy routes remain available for compatibility.
-
-## Demonstrable public work
-
-| Example | Try or inspect | Evidence and boundaries |
+| Example | What it shows | Open |
 | --- | --- | --- |
-| Interactive JavaScript engineering lab | [Run in browser](https://natanaelprogimo-afk.github.io/portfolio/en/labs/) | Synthetic CSV comparison, idempotency and event aggregation; no remote backend |
-| Python HTTP/SQLite sample | [Source + tests](examples/backend/) | Validation, replay/conflict handling and unit tests; local educational service |
-| Python CSV reconciliation | [CLI + tests](examples/csv/) | Independent Python implementation, fictional input fixtures, CSV export and unittest |
-| SQL reporting exercises | [Queries + tests](examples/sql/) | Schema, indexes, window functions and explainable query plans |
-| This bilingual portfolio | [React/TypeScript source](src/) | Accessible UI, CI checks, EN/ES pages and GitHub Pages deployment |
+| Python CSV reconciliation | Compares two CSV feeds with decimal-safe money checks and reports match, mismatch, missing and extra rows | [Source and tests](examples/csv/) |
+| Python HTTP API with SQLite | Input validation, idempotent requests, conflict handling and unit tests (runs locally, not hosted) | [Source and tests](examples/backend/) |
+| SQL reporting | Schema, indexes, window functions and query plans | [Queries and tests](examples/sql/) |
+| Browser engineering lab | CSV comparison, idempotency and event aggregation in plain JavaScript | [Run in browser](https://natanaelprogimo-afk.github.io/portfolio/en/labs/) |
+| This portfolio | React and TypeScript, English and Spanish routes, accessible components, CI with browser tests | [Source](src/) |
 
-## Selected project experience
+Read the write-up for each one in the [engineering case studies](https://natanaelprogimo-afk.github.io/portfolio/en/cases/).
 
-- **Two business websites completed** — dental practice and paint retailer. Client URLs and screenshots are not public until permission is confirmed.
-- **Catalog Integrity Engine** — internal data comparison prototype, distinct from the public synthetic examples.
-- **AI Automation Factory** — private development; production adoption and customer outcomes are not claimed.
-- **VYRA Fitness** — private design/testing; no public app-store release is claimed.
+## Other experience
 
-[Engineering case studies](https://natanaelprogimo-afk.github.io/portfolio/en/cases/) · [VYRA buyer trust and security](https://natanaelprogimo-afk.github.io/portfolio/en/trust/)
+- **Two business websites** for a dental practice and a paint retailer. Completed for clients; URLs and screenshots stay private until the clients give permission.
+- **Catalog Integrity Engine**: internal prototype for finding mismatches between product feeds.
+- **AI Automation Factory** and **VYRA Fitness**: private projects in development. No production use, customers or app-store release is claimed.
 
-## Run and test locally
+## Run it locally
 
-Requirements: Node.js 22.12+ and Python 3.11+.
+Requires Node.js 22.12 or newer and Python 3.11 or newer.
 
 ```bash
 npm ci
-npm run dev
-npm run build
+npm run dev        # start the site
+npm run build      # typecheck and build
 npm run lint
 npm test
+
+python -m unittest discover -s examples/csv -p "test_*.py" -v
 python -m unittest discover -s examples/backend -p "test_*.py" -v
 python -m unittest discover -s examples/sql -p "test_*.py" -v
-python -m unittest discover -s examples/csv -p "test_*.py" -v
 ```
 
-GitHub Actions additionally runs Chrome end-to-end and automated axe-core accessibility checks; the deploy workflow checks out the exact commit that passed quality checks. These tests do not constitute independent WCAG certification or SaaS security attestation.
+GitHub Actions also runs browser end-to-end tests and automated axe-core accessibility checks on every push. These checks are not an independent accessibility certification.
 
-## Source and documentation
+## Repository map
 
-- Website: `src/App.tsx`, `src/data/`, `src/v9.css`, `src/index.css`
-- Interactive lab: `public/labs/` and `scripts/labs.test.mjs`
-- Python and SQL examples: `examples/`
-- CI and Pages: `.github/workflows/`
-- [Detailed V1–V10 implementation history](docs/PORTFOLIO_VERSION_HISTORY_V10.md)
-- [Reproducible Upwork case publishing notes](docs/UPWORK_EVIDENCE_PACK_V10.md)
-- [Profile README ready for publication](docs/GITHUB_PROFILE_README.md)
-- [V15 change log and remaining human checks](docs/V15_RELEASE_NOTES.md)
+| Path | Contents |
+| --- | --- |
+| `src/` | The website (React, TypeScript, Vite) |
+| `examples/` | Python, SQL and WordPress examples with tests |
+| `public/` | Static pages: labs, case studies, résumé, VYRA trust pages |
+| `scripts/` | Build steps and tests |
+| `docs/` | Evidence notes, release notes and publishing checklists |
+| `commercial/` | Business-readiness templates for the VYRA product line |
 
-**Evidence policy:** all public demonstrations are independent examples using synthetic data. Private VYRA implementations, credentials and customer data are excluded. No results, clients, certifications, or sales are fabricated.
+## Evidence policy
+
+Public demonstrations use synthetic data and are independent from private VYRA code. Projects are labeled public, private or client work. No clients, results, certifications or sales are invented.
 
 © 2026 Alerson Morales.

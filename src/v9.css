@@ -455,3 +455,20 @@ body{background:var(--bg)}
  .mobile-cli .copy-command{margin:0;justify-content:center}
  .mobile-cli .copy-command-status{margin:0}
 }
+
+/* V16: recruiter-first polish.
+   1) The visitor sees the person's name in the hero, not only in the header.
+   2) Text that carried key information was 9-11px; it now meets a 12px floor.
+   3) The hero panel no longer tilts, which reads as a template effect.
+   Rules sit last in the cascade and keep the same specificity as the rules they refine. */
+.hero-name{margin:0 0 16px;font-size:clamp(18px,1.9vw,22px);font-weight:760;letter-spacing:-.015em;color:var(--text)}
+.hero-visual{transform:none}
+.project-card-top{flex-wrap:wrap}
+.project-status,.project-private,.project-notes h4{font-size:12px}
+.project-notes p{font-size:13px;line-height:1.7}
+.project-category{font-size:11.5px}
+.tag-list span{font-size:12px}
+.proof-grid span{font-size:12.5px}
+.about-aside dd{font-size:13.5px}
+.site-nav a{font-size:13px}
+.visual-disclaimer{font-size:12px;line-height:1.6}

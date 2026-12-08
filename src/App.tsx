@@ -191,6 +191,7 @@ export default function App() {
         <section className="hero" id="top" aria-labelledby="hero-title">
           <div className="container hero-layout">
             <div className="hero-copy">
+              <p className="hero-name">Alerson Morales</p>
               <div className="eyebrow"><span className="tiny-square" /> {t.heroLabel}</div>
               <h1 id="hero-title">{t.heroLine1}<br /><em>{t.heroLine2}</em></h1>
               <p className="hero-focus">{t.heroFocus}</p>
