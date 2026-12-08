@@ -24,7 +24,8 @@ const data={
   section3:"Completed client work · references pending",client:"Two websites reported completed: one for a dental practice and one for a paint retailer. Names, original URLs, screenshots and performance results are withheld pending authorization.",
   section4:"Private projects · not public releases",privateWork:"VYRA Fitness (design and testing), private automation development and internal catalog experiments are not presented as deployed client systems or published subscriptions.",
   section5:"Engineering skills",skills:[
-    ["Programming","Python, JavaScript, TypeScript, Java, PHP, C#, SQL, HTML, CSS"],
+    ["With public code and tests","Python, JavaScript, TypeScript, SQL"],
+    ["Also listed","Java, PHP, C#, HTML, CSS"],
     ["Frontend & mobile","React, Next.js, React Native, Expo, responsive layouts"],
     ["Backend & data","REST APIs, FastAPI, Node.js, SQLite, MySQL, PostgreSQL, Supabase"],
     ["Workflow","Git, GitHub, API integrations, automated testing, PowerShell"]
@@ -48,7 +49,8 @@ const data={
   section3:"Trabajo terminado para clientes · referencias pendientes",client:"Dos sitios web declarados terminados: uno para una clínica dental y otro para una tienda de pinturas. No se publican nombres, enlaces originales, capturas ni métricas sin autorización.",
   section4:"Proyectos privados · no publicados",privateWork:"VYRA Fitness (diseño y pruebas), desarrollo privado de automatizaciones y experimentos internos de catálogos no se presentan como sistemas implantados para clientes ni como suscripciones publicadas.",
   section5:"Competencias técnicas",skills:[
-    ["Programación","Python, JavaScript, TypeScript, Java, PHP, C#, SQL, HTML, CSS"],
+    ["Con código público y pruebas","Python, JavaScript, TypeScript, SQL"],
+    ["También incluidos","Java, PHP, C#, HTML, CSS"],
     ["Frontend y móvil","React, Next.js, React Native, Expo, interfaces adaptables"],
     ["Backend y datos","API REST, FastAPI, Node.js, SQLite, MySQL, PostgreSQL, Supabase"],
     ["Procesos","Git, GitHub, integraciones API, pruebas automáticas, PowerShell"]

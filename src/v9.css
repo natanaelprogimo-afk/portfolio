@@ -472,3 +472,12 @@ body{background:var(--bg)}
 .about-aside dd{font-size:13.5px}
 .site-nav a{font-size:13px}
 .visual-disclaimer{font-size:12px;line-height:1.6}
+
+/* V17: one hiring path. The single card spans the page and the VYRA link is a quiet line below it.
+   Rules come last in the cascade; the buyer link keeps a 44px tap target. */
+.routes-grid{grid-template-columns:1fr}
+.route-card{max-width:none}
+@media(min-width:900px){.route-card ul{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}}
+.route-buyer{margin:18px 0 0;font-size:14px;line-height:1.6;color:#bfcdc7}
+.route-buyer-link{display:inline-flex;align-items:center;gap:4px;min-height:44px;margin-left:8px;padding:0 4px;color:var(--accent)}
+.routes-disclaimer{font-size:12.5px}
