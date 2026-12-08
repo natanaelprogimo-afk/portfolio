@@ -4,7 +4,7 @@
 
 ## Completed in source
 
-1. **Reproducibility:** source-backed Python CSV command displayed on the desktop hero, a copy control, and dedicated [backend](../examples/backend/README.md) and [SQL](../examples/sql/README.md) setup/test guides.
+1. **Reproducibility:** source-backed Python CSV command displayed on the desktop hero, a copy control, and dedicated [backend](../../examples/backend/README.md) and [SQL](../../examples/sql/README.md) setup/test guides.
 2. **Lab mobile UX:** accessible result regions with live updates; native desktop table with caption; narrow-screen data presented as readable definition-list cards instead of hiding the last table column.
 3. **EN/ES continuity:** language switches in the standalone Cases/Labs pages preserve the active hash section; exact Spanish labels replace untranslated no-JS links.
 4. **Technical SEO:** canonical-only sitemap (10 URLs), section-specific x-default alternates, non-indexable legacy aliases, truthful localized WebPage/ProfilePage JSON-LD, and a predictable English-only unlocalized root alias.
@@ -20,7 +20,7 @@ The account browser was not signed in, so these profile/account changes were **n
 
 - [Profile settings](https://github.com/settings/profile): Name `Alerson Morales`; Bio `Software Developer | Python automation, APIs, React/Next.js & SQL | Founder of VYRA | Remote from Uruguay`; Website `https://natanaelprogimo-afk.github.io/portfolio/en/`.
 - [Portfolio repository](https://github.com/natanaelprogimo-afk/portfolio): About description `Alerson Morales — Python, API, React/TypeScript and SQL engineering portfolio with bilingual case studies and reproducible public examples`; Website `https://natanaelprogimo-afk.github.io/portfolio/en/`.
-- Optional: create the public profile repository `natanaelprogimo-afk/natanaelprogimo-afk` and copy [profile README](GITHUB_PROFILE_README.md) into its root `README.md`. This must be created through your own authenticated GitHub account.
+- Optional: create the public profile repository `natanaelprogimo-afk/natanaelprogimo-afk` and copy [profile README](../GITHUB_PROFILE_README.md) into its root `README.md`. This must be created through your own authenticated GitHub account.
 
 The browser inspection found **no authenticated session**; do not claim profile settings are fixed. Profile: https://github.com/natanaelprogimo-afk.
 

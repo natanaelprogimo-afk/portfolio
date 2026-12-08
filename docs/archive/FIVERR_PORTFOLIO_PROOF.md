@@ -4,10 +4,10 @@ These are independent educational projects and synthetic tests, not paid custome
 
 | Fiverr project | Public evidence | Verified | Still missing |
 |---|---|---|---|
-| VYRA Python CSV Reconciliation Demo | [Python CSV example](../examples/csv/README.md), source/tests | Fixture and Python tests were run locally when the project evidence was prepared | Verify uploaded PDF/screenshots and actual Fiverr package settings |
-| Bilingual React & TypeScript Portfolio | [Public site](https://natanaelprogimo-afk.github.io/portfolio/en/) and [React source](../src/App.tsx) | Source and browser/CI test definitions are inspectable | Do not describe as Next.js or a paid client bug fix |
-| JavaScript Automation & API Reliability Demo | [Public JS laboratory](../public/labs/logic.mjs) and [unit tests](../scripts/labs.test.mjs); [n8n manual demo](../examples/n8n/README.md) | n8n Node harness and owner-reported n8n execution: 5 records, 3 accepted, 2 rejected, QA assertion passed | No live API integration or real credentials; execution result provided by owner |
-| VYRA Responsive Layout Repair Demo | [Child-theme scaffold](../examples/wordpress/README.md), CSS/PHP examples | Static Chromium checks, PHP lint/mock, plus owner-reported local WordPress theme/plugin test: After overflow false at 320/390/768/1366 px | Local demo only; capture authentic After screenshot, no production deployment |
+| VYRA Python CSV Reconciliation Demo | [Python CSV example](../../examples/csv/README.md), source/tests | Fixture and Python tests were run locally when the project evidence was prepared | Verify uploaded PDF/screenshots and actual Fiverr package settings |
+| Bilingual React & TypeScript Portfolio | [Public site](https://natanaelprogimo-afk.github.io/portfolio/en/) and [React source](../../src/App.tsx) | Source and browser/CI test definitions are inspectable | Do not describe as Next.js or a paid client bug fix |
+| JavaScript Automation & API Reliability Demo | [Public JS laboratory](../../public/labs/logic.mjs) and [unit tests](../../scripts/labs.test.mjs); [n8n manual demo](../../examples/n8n/README.md) | n8n Node harness and owner-reported n8n execution: 5 records, 3 accepted, 2 rejected, QA assertion passed | No live API integration or real credentials; execution result provided by owner |
+| VYRA Responsive Layout Repair Demo | [Child-theme scaffold](../../examples/wordpress/README.md), CSS/PHP examples | Static Chromium checks, PHP lint/mock, plus owner-reported local WordPress theme/plugin test: After overflow false at 320/390/768/1366 px | Local demo only; capture authentic After screenshot, no production deployment |
 
 ## Priority edit list inside Fiverr
 
