@@ -64,3 +64,9 @@ a{color:var(--accent)}a:focus-visible{outline:3px solid var(--accent);outline-of
 .case[data-evidence="client"]{border-top-color:#acc096}
 .case[data-evidence="client"] .status{border-color:#90aa91;background:#213127;color:#ecf9d5}
 @media(max-width:650px){.case-group{padding-top:24px}.case-group-heading{gap:12px}.case{padding:26px 0 34px}}
+
+/* V16: readable small text. Labels that carry meaning use a 12px floor. */
+.kicker,.case .case-kicker{font-size:12px;letter-spacing:.1em}
+.diagram .label{font-size:12px;letter-spacing:.08em}
+.stack span{font-size:12px}
+.evidence-note{font-size:13px}
