@@ -107,7 +107,7 @@ function professionalJsonLd(locale){
     name:"Alerson Morales",
     url:site+locale+"/",
     description:pageCopy[locale].description,
-    jobTitle:locale==="es"?"Desarrollador de software full-stack":"Full-Stack Software Developer",
+    jobTitle:locale==="es"?"Desarrollador de software junior":"Junior Software Developer",
     knowsLanguage:["Spanish","English","Portuguese"],
     knowsAbout:["Python","TypeScript","React","FastAPI","SQL","Backend Development","Software Testing"],
     homeLocation:{"@type":"Country",name:"Uruguay"},
