@@ -105,11 +105,11 @@ try {
   for (const language of ["en","es"]) {
     await page.goto(origin+"/"+language+"/",{waitUntil:"networkidle"});
     assert.equal(await page.locator('main[data-release="v15"]').count(),1);
-    assert.equal(await page.locator("#start-here .route-card").count(),2);
+    assert.equal(await page.locator("#start-here .route-card").count(),1);
     assert.equal(await page.locator(".verified-quick-links a").count(),4);
     assert.equal(await page.locator(".project-status-guide").count(),1);
     assert.equal(await page.locator("#start-here .route-card a[href$='/"+language+"/hiring/']").count(),1);
-    assert.equal(await page.locator("#start-here .route-card a[href$='/"+language+"/trust/']").count(),1);
+    assert.equal(await page.locator("#start-here a.route-buyer-link[href$='/"+language+"/trust/']").count(),1);
     assert.equal(await page.locator(".hero-cta a[href$='resume-"+language+".pdf']").count(),1);
     assert.equal(await page.locator(".hero-meta a").count(),3);
     assert.equal(await page.locator(".hero-cta a[href='#evidence']").count(),1);
@@ -343,7 +343,7 @@ try {
     left:c.getBoundingClientRect().left,right:c.getBoundingClientRect().right,
     windowWidth:document.documentElement.clientWidth
   })));
-  assert.equal(routeDimensions.length,2);
+  assert.equal(routeDimensions.length,1);
   assert.ok(routeDimensions.every(x=>x.left>=-1&&x.right<=x.windowWidth+1));
   await page.setViewportSize({width:320,height:844});
   await page.goto(origin+"/en/",{waitUntil:"networkidle"});

@@ -1,33 +1,14 @@
-import { ArrowUpRight, BadgeCheck, BriefcaseBusiness, ShieldCheck } from "lucide-react";
+import { ArrowUpRight, BadgeCheck, BriefcaseBusiness } from "lucide-react";
 import type { Locale } from "../data/projects";
 import { copy } from "../data/copy";
 
 /**
- * Two different audiences, two honest paths. The buyer route is due diligence,
- * not a live product catalog or a promise that private products are released.
+ * One path for the person this site is written for: someone deciding whether to
+ * interview a junior developer. The VYRA trust center stays reachable through a
+ * small link, but it no longer competes with the hiring brief for attention.
  */
 export default function VisitorRoutes({ locale }: { locale: Locale }) {
   const t = copy[locale];
-  const pages = [
-    {
-      icon: BriefcaseBusiness,
-      eyebrow: t.routeHiringLabel,
-      title: t.routeHiringTitle,
-      text: t.routeHiringDescription,
-      bullets: t.routeHiringBullets,
-      action: t.routeHiringAction,
-      href: import.meta.env.BASE_URL + locale + "/hiring/"
-    },
-    {
-      icon: ShieldCheck,
-      eyebrow: t.routeBuyerLabel,
-      title: t.routeBuyerTitle,
-      text: t.routeBuyerDescription,
-      bullets: t.routeBuyerBullets,
-      action: t.routeBuyerAction,
-      href: import.meta.env.BASE_URL + locale + "/trust/"
-    }
-  ];
   return (
     <section className="visitor-routes" id="start-here" aria-labelledby="routes-heading">
       <div className="container">
@@ -37,23 +18,27 @@ export default function VisitorRoutes({ locale }: { locale: Locale }) {
           <p>{t.routeIntro}</p>
         </div>
         <div className="routes-grid">
-          {pages.map(({icon: Icon, eyebrow, title, text, bullets, action, href}) => (
-            <article className="route-card" key={href}>
-              <div className="route-top">
-                <span className="route-icon"><Icon size={21} aria-hidden="true"/></span>
-                <span className="route-eyebrow">{eyebrow}</span>
-              </div>
-              <h3>{title}</h3>
-              <p>{text}</p>
-              <ul>
-                {bullets.map(item => <li key={item}><BadgeCheck size={16} aria-hidden="true"/>{item}</li>)}
-              </ul>
-              <a className="route-link" href={href}>
-                {action}<ArrowUpRight size={17} aria-hidden="true"/>
-              </a>
-            </article>
-          ))}
+          <article className="route-card">
+            <div className="route-top">
+              <span className="route-icon"><BriefcaseBusiness size={21} aria-hidden="true"/></span>
+              <span className="route-eyebrow">{t.routeHiringLabel}</span>
+            </div>
+            <h3>{t.routeHiringTitle}</h3>
+            <p>{t.routeHiringDescription}</p>
+            <ul>
+              {t.routeHiringBullets.map(item => <li key={item}><BadgeCheck size={16} aria-hidden="true"/>{item}</li>)}
+            </ul>
+            <a className="route-link" href={import.meta.env.BASE_URL + locale + "/hiring/"}>
+              {t.routeHiringAction}<ArrowUpRight size={17} aria-hidden="true"/>
+            </a>
+          </article>
         </div>
+        <p className="route-buyer">
+          {t.routeBuyerPrompt}
+          <a className="route-buyer-link" href={import.meta.env.BASE_URL + locale + "/trust/"}>
+            {t.routeBuyerAction}<ArrowUpRight size={15} aria-hidden="true"/>
+          </a>
+        </p>
         <p className="routes-disclaimer">{t.routeDisclaimer}</p>
       </div>
     </section>
